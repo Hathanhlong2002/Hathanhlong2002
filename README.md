@@ -6,7 +6,7 @@
 
 <a href="https://hathanhlong2002.github.io/github-repos-dashboard/"><img alt="Interactive Dashboard" src="https://img.shields.io/badge/Interactive_Dashboard-2563EB?style=for-the-badge&logo=githubpages&logoColor=white"></a> <a href="https://hathanhlong2910.itch.io"><img alt="Itch.io" src="https://img.shields.io/badge/Itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white"></a> <img alt="Profile Views" src="https://komarev.com/ghpvc/?username=Hathanhlong2002&style=for-the-badge&color=6d28d9&label=VIEWS">
 
-<sub>📍 VietNamese &nbsp;·&nbsp; 📦 38 repos (27 public · 11 private) &nbsp;·&nbsp; 🕒 Synced 2026-11-27</sub>
+<sub>📍 VietNamese &nbsp;·&nbsp; 📦 38 repos (27 public · 11 private) &nbsp;·&nbsp; 🕒 Synced 2026-11-30</sub>
 
 </div>
 
@@ -36,12 +36,12 @@ flowchart LR
     subgraph STACK["Top Languages"]
         L1["C# · 4"]
         L2["Jupyter Notebook · 3"]
-        L3["HTML · 2"]
+        L3["Python · 2"]
     end
     subgraph PROJECTS["Latest Highlights"]
         P1["BallPlatform3d-Casual-Game_Unity"]
         P2["gflow-cli"]
-        P3["github-repos-dashboard-Fork"]
+        P3["github-repos-dashboard"]
     end
     DEV --> D1
     DEV --> D2
@@ -60,7 +60,7 @@ flowchart LR
 
 **Languages**
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![ShaderLab](https://img.shields.io/badge/ShaderLab-222C37?style=for-the-badge&logo=unity&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![ShaderLab](https://img.shields.io/badge/ShaderLab-222C37?style=for-the-badge&logo=unity&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 **Engines, Frameworks & AI Tools**
 
@@ -72,8 +72,8 @@ flowchart LR
 
 | Project | Category | Language | Highlights | Updated |
 |---------|----------|----------|------------|---------|
+| [**github-repos-dashboard**](https://github.com/Hathanhlong2002/github-repos-dashboard) | 🌐 Web / Frontend | `Python` | Automated overview & manager for all personal GitHub repositories. Helps the owner and… | `2026-11-27` |
 | [**github-repos-dashboard-Fork**](https://github.com/Hathanhlong2002/github-repos-dashboard-Fork) | 🌐 Web / Frontend | `Python` | Automated GitHub repos dashboard and dynamic profile README | `2026-11-27` |
-| [**github-repos-dashboard**](https://github.com/Hathanhlong2002/github-repos-dashboard) | 🌐 Web / Frontend | `HTML` | Automated overview & manager for all personal GitHub repositories. Helps the owner and… | `2026-11-10` |
 | [**BallPlatform3d-Casual-Game_Unity**](https://github.com/Hathanhlong2002/BallPlatform3d-Casual-Game_Unity) | 🎮 Unity / Game | `ShaderLab` | unity 3d casual game | `2026-10-18` |
 | [**gflow-cli**](https://github.com/Hathanhlong2002/gflow-cli) | 🤖 AI / ML | `TypeScript` | GFlow CLI — Command-line tool that automates Google Flow in your local Chrome browser.… | `2026-10-14` |
 | [**wxt**](https://github.com/Hathanhlong2002/wxt) | 📁 Other | `-` | ⚡ Next-gen Web Extension Framework | `2026-09-12` |
@@ -104,12 +104,12 @@ flowchart LR
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Hathanhlong2002&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&cache_bust=202611271025"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Hathanhlong2002&show_icons=true&include_all_commits=true&count_private=true&theme=default&border_color=d0d7de&bg_color=ffffff&title_color=1d4ed8&icon_color=4f46e5&cache_bust=202611271025"><img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Hathanhlong2002&show_icons=true&include_all_commits=true&count_private=true&theme=default&border_color=d0d7de&bg_color=ffffff&title_color=1d4ed8&icon_color=4f46e5&cache_bust=202611271025" height="175"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hathanhlong2002&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&cache_bust=202611271025"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hathanhlong2002&layout=compact&langs_count=8&theme=default&border_color=d0d7de&bg_color=ffffff&title_color=1d4ed8&cache_bust=202611271025"><img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hathanhlong2002&layout=compact&langs_count=8&theme=default&border_color=d0d7de&bg_color=ffffff&title_color=1d4ed8&cache_bust=202611271025" height="175"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Hathanhlong2002&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&cache_bust=202611300433"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Hathanhlong2002&show_icons=true&include_all_commits=true&count_private=true&theme=default&border_color=d0d7de&bg_color=ffffff&title_color=1d4ed8&icon_color=4f46e5&cache_bust=202611300433"><img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Hathanhlong2002&show_icons=true&include_all_commits=true&count_private=true&theme=default&border_color=d0d7de&bg_color=ffffff&title_color=1d4ed8&icon_color=4f46e5&cache_bust=202611300433" height="175"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hathanhlong2002&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&cache_bust=202611300433"><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hathanhlong2002&layout=compact&langs_count=8&theme=default&border_color=d0d7de&bg_color=ffffff&title_color=1d4ed8&cache_bust=202611300433"><img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hathanhlong2002&layout=compact&langs_count=8&theme=default&border_color=d0d7de&bg_color=ffffff&title_color=1d4ed8&cache_bust=202611300433" height="175"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=Hathanhlong2002&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=6&cache_bust=202611271025"><source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=Hathanhlong2002&theme=flat&no-frame=true&no-bg=true&row=1&column=6&margin-w=6&cache_bust=202611271025"><img alt="GitHub Trophies" src="https://github-profile-trophy.vercel.app/?username=Hathanhlong2002&theme=flat&no-frame=true&no-bg=true&row=1&column=6&margin-w=6&cache_bust=202611271025"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy.vercel.app/?username=Hathanhlong2002&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=6&cache_bust=202611300433"><source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app/?username=Hathanhlong2002&theme=flat&no-frame=true&no-bg=true&row=1&column=6&margin-w=6&cache_bust=202611300433"><img alt="GitHub Trophies" src="https://github-profile-trophy.vercel.app/?username=Hathanhlong2002&theme=flat&no-frame=true&no-bg=true&row=1&column=6&margin-w=6&cache_bust=202611300433"></picture>
 </p>
 
 ---
